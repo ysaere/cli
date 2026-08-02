@@ -1,0 +1,50 @@
+{
+  "name": "@ysaere/cli",
+  "version": "0.3.0",
+  "description": "Ysaere CLI \u2014 balance, run intel swarms, poll, and print reports via /v1. Every report ships a Trust Receipt.",
+  "license": "MIT",
+  "author": "Ysaere, Inc.",
+  "homepage": "https://ysaere.com/builders/cli/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ysaere/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ysaere/cli/issues"
+  },
+  "keywords": [
+    "ysaere",
+    "cli",
+    "due-diligence",
+    "market-intelligence",
+    "angel-investing",
+    "provenance",
+    "ai-agents"
+  ],
+  "type": "module",
+  "bin": {
+    "ysaere": "ysaere.mjs"
+  },
+  "files": [
+    "ysaere.mjs",
+    "lib/*.mjs",
+    "!lib/*.test.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node ./ysaere.mjs",
+    "type-check": "node -e \"console.log('cli: ESM, no tsc')\"",
+    "build": "node -e \"console.log('cli: nothing to build')\"",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "vitest": "3.2.6"
+  }
+}
